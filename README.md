@@ -36,7 +36,7 @@
 | 🌐 Web | TypeScript · React · Vite · Tailwind · HTML/CSS |
 | 🍏 iOS | Swift · SwiftUI · WKWebView |
 | 🗄️ Backend | PHP · MariaDB · REST APIs · Docker |
-| 🐧 Systems | Linux · AluminiumOS · Nginx · Bash · Synology NAS |
+| 🐧 Systems | Python · Linux · AluminiumOS · Nginx · Bash · Synology NAS |
 
 ## 🚀 Projects in production
 
@@ -46,6 +46,7 @@
 | **Lebeche official website** | Static, indexable site with its own admin panel | [Live](https://www.corrientelebeche.es/lebeche/) · [Repo](https://github.com/jesuscastilla/lebeche-web) |
 | **gbOS86** | Operating system based on AluminiumOS / Googlebook OS (Android 17) running natively on x86_64 PCs with ISA emulation, live USB installer and Play Store | [Web](https://gbos86.com) · [Repo](https://github.com/jesuscastilla/gbos-x86) |
 | **TapeOS** | Free-software operating system based on ChromeOS/ChromiumOS, made in Andalusia | [Repo](https://github.com/jesuscastilla/TapeOS) |
+| **MD a PDF** | Convert Markdown documents to print-ready vertical A4 PDFs on Windows (zero Pandoc/LaTeX) with GUI and Chromium engine | [Repo](https://github.com/jesuscastilla/MDtoNormalPeople) |
 | **Mondera's App** | CalDAV, mail, web and drive unified for Lebeche's organizers | [Repo](https://github.com/jesuscastilla/monderas-app) |
 | **Hackintosh Z590** | macOS Sonoma on non-Apple hardware (OpenCore, rEFInd, OCLP) | [Repo](https://github.com/jesuscastilla/hackintosh-Z590) |
 
