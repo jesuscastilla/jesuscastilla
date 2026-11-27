@@ -24,7 +24,7 @@
 
 ## 👨‍💻 About me
 
-**Self-taught** developer with over a decade of volunteering. I build software end to end —Android and iOS apps, web/PWA, backend and infrastructure— for the **Barrioteca Acalencá** community library and the **Lebeche** association, all in production today.
+**Self-taught** developer with over a decade of volunteering. I build software end to end —operating systems (AluminiumOS, ChromeOS/Linux), Android and iOS apps, web/PWA, backend and infrastructure— for the **Barrioteca Acalencá** community library and the **Lebeche** association, all in production today.
 
 > «Software should behave like a good butler: discreet, attentive, almost invisible.»
 
@@ -36,7 +36,7 @@
 | 🌐 Web | TypeScript · React · Vite · Tailwind · HTML/CSS |
 | 🍏 iOS | Swift · SwiftUI · WKWebView |
 | 🗄️ Backend | PHP · MariaDB · REST APIs · Docker |
-| 🐧 Systems | Linux · Nginx · Bash · Synology NAS |
+| 🐧 Systems | Linux · AluminiumOS · Nginx · Bash · Synology NAS |
 
 ## 🚀 Projects in production
 
@@ -44,6 +44,7 @@
 |---|---|---|
 | **Barrioteca Acalencá** | Complete community-library ecosystem: Android app, web/PWA, iOS app and backend | [Web](https://www.corrientelebeche.es/barrioteca/) · [Android](https://github.com/jesuscastilla/barrioteca-android) · [iOS](https://github.com/jesuscastilla/barrioteca-ios) · [Backend](https://github.com/jesuscastilla/barrioteca-slims) |
 | **Lebeche official website** | Static, indexable site with its own admin panel | [Live](https://www.corrientelebeche.es/lebeche/) · [Repo](https://github.com/jesuscastilla/lebeche-web) |
+| **gbOS86** | Operating system based on AluminiumOS / Googlebook OS (Android 17) running natively on x86_64 PCs with ISA emulation, live USB installer and Play Store | [Web](https://gbos86.com) · [Repo](https://github.com/jesuscastilla/gbos-x86) |
 | **TapeOS** | Free-software operating system based on ChromeOS/ChromiumOS, made in Andalusia | [Repo](https://github.com/jesuscastilla/TapeOS) |
 | **Mondera's App** | CalDAV, mail, web and drive unified for Lebeche's organizers | [Repo](https://github.com/jesuscastilla/monderas-app) |
 | **Hackintosh Z590** | macOS Sonoma on non-Apple hardware (OpenCore, rEFInd, OCLP) | [Repo](https://github.com/jesuscastilla/hackintosh-Z590) |
